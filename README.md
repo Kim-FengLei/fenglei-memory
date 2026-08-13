@@ -1,6 +1,6 @@
-# 风雷令 · 学而非存 🧠
+# 风雷记忆 · 学而非存 🧠
 
-> **Fenglei · Learn, Don't Store**
+> **Fenglei Memory · Learn, Don't Store**
 > 风雷Agent 长期记忆方法论 —— retain / recall / reflect，学会做事，而非堆存内容
 
 [English](#english) | [中文](#中文)
@@ -31,7 +31,7 @@
 
 结果就是记忆库越来越像仓库，检索越来越像捞针，明明做过，下次还得重新想。
 
-这套方法论把记忆分成四层：
+### 四层记忆架构
 
 | 层级 | 内容 | 去向 |
 |---|---|---|
@@ -52,6 +52,14 @@
 - 同类坑重复踩 2 次以上
 - 忘一次就带来明显返工
 - 规律横跨多个任务仍然成立
+
+### 记忆管理五步法
+
+```
+写入（四要素规范）→ 检索（三层检索法）→ 反思（轻反思）→ 升格（技能化）→ 清理（日清周结月升格）
+```
+
+配套规范：记忆写入四要素、三层检索法、记忆生命周期、质量五标准、三套模板、四大误区，全部在 `SKILL.md` 中。
 
 ### 怎么用？
 
@@ -82,18 +90,7 @@ Inspired by the Hindsight project:
 
 But the ultimate goal is not archiving — it's forming **reusable judgment criteria, SOPs, and skill packages**.
 
-### Why do you need it?
-
-The old memory pattern:
-
-- Something happens → save an entry
-- A chat ends → store the transcript
-- A fix is made → file a log
-- Over time: **stored a lot, but never really learned**
-
-The memory base becomes a warehouse. Retrieval becomes needle-hunting. You've done it before, but next time you start from zero.
-
-This methodology organizes memory into four layers:
+### Four-layer memory architecture
 
 | Layer | Content | Destination |
 |---|---|---|
@@ -114,6 +111,14 @@ Promotion triggers (any one):
 - Same pitfall hit 2+ times
 - Forgetting once causes significant rework
 - The pattern holds across multiple tasks
+
+### Memory lifecycle
+
+```
+Write (4-element rule) → Retrieve (3-layer search) → Reflect → Promote (to skill) → Clean (daily/weekly/monthly)
+```
+
+All detailed in `SKILL.md`: writing rules, retrieval methods, lifecycle management, quality standards, templates, and common pitfalls.
 
 ### How to use
 
