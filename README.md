@@ -1,6 +1,7 @@
-# Hindsight: Learn, Don't Store 🧠
+# 风雷令 · 学而非存 🧠
 
-> **A long-term memory methodology for AI agents — retain, recall, reflect, and grow into skills instead of piling up archives.**
+> **Fenglei · Learn, Don't Store**
+> 风雷Agent 长期记忆方法论 —— retain / recall / reflect，学会做事，而非堆存内容
 
 [English](#english) | [中文](#中文)
 
@@ -10,7 +11,7 @@
 
 ### 这是什么？
 
-一套给 AI Agent（智能体）用的**长期记忆方法论**。
+一套给 AI Agent（智能体）用的**长期记忆方法论**，来自风雷令。
 
 解决一个核心问题：**让 Agent 从协作中"学会做事"，而不是只会"存下内容"。**
 
@@ -71,7 +72,7 @@
 
 ### What is this?
 
-A **long-term memory methodology for AI agents**.
+A **long-term memory methodology for AI agents**, from Fenglei.
 
 It solves one core problem: **teaching agents to "learn how to work" from collaboration — instead of just "storing what happened".**
 
@@ -131,7 +132,7 @@ Promotion triggers (any one):
 
 ## License
 
-MIT © 2026 阁主KIM
+MIT © 2026 风雷令 · Fenglei
 
 ## Star History
 

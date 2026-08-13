@@ -1,230 +1,248 @@
-# Hindsight: Learn, Don't Store — A Long-Term Memory Methodology for AI Agents
+# 风雷令 · 学而非存
 
-> 中文名：学而非存 — AI Agent 长期记忆方法论
+> **Fenglei · Learn, Don't Store**
+> 风雷Agent 长期记忆方法论
 
-## Positioning
+## 技能定位
 
-This skill does NOT stuff every chat, every file, and every context into long-term memory.
+这套技能不是把所有聊天、所有文件、所有上下文一股脑塞进长期记忆。
 
-It solves a more fundamental problem:
-**Teaching an AI Agent to "learn how to do things" from collaboration — instead of just "storing what happened".**
+它要解决的问题更本质：
+**让风雷Agent 从一次次协作里"学会做事"，而不是只"存下内容"。**
 
-In other words:
+换句话说：
 
-- Don't pile up more and more memories
-- Refine reusable experience into sharper and sharper form
-- Finally crystallize it into stable, invokable judgment standards, SOPs, and skill packages
+- 不是把记忆越堆越多
+- 而是把可复用的经验越炼越精
+- 最后沉淀成稳定可调用的判断标准、操作流程和技能包
 
-This methodology is directly inspired by the Hindsight philosophy:
-**retain / recall / reflect — but the ultimate goal is not archiving, it's forming mental models.**
-
----
-
-## What This Skill Replaces (The Old Pattern)
-
-The old pattern usually looks like this:
-
-- Something happens → record an entry
-- A conversation ends → save a transcript
-- A fix is made → file a log
-- Over time, information grows, but truly reusable "methods" become harder to find
-
-The result:
-
-- The memory base becomes a warehouse
-- Retrieval becomes searching for a needle in a haystack
-- You've done it before, but next time you still have to figure it out from scratch
-- In the end: "stored a lot" but never really "learned"
-
-That is NOT the long-term collaboration mode we want.
+这套思路借鉴 Hindsight 的核心理念：
+**retain / recall / reflect，但最终目标不是存档，而是形成 mental models。**
 
 ---
 
-## Key Ideas Learned from Hindsight
+## 这套技能要替代的旧模式
 
-### 1. Retain: Capture raw facts first — but never treat raw facts as the endpoint
+旧模式通常长这样：
 
-Raw facts matter. They are the raw material, not the final product.
+- 发生一件事，就记一条
+- 聊过一次，就存一段
+- 做过一个修复，就丢一份日志
+- 时间一长，信息越来越多，但真正能复用的"方法"越来越难找
 
-Examples:
+结果就是：
 
-- The user confirmed a product direction
-- A deployment hit a specific pitfall
-- A button on the entry page failed, ultimately traced to a JS parse error
+- 记忆库越来越像仓库
+- 检索越来越像捞针
+- 明明做过，下一次还得重新想
+- 最终是"存了很多"，却没有真正"学会"
 
-All of these should be retained first.
-
-### 2. Recall: Retrieval relies not only on keywords, but on structure and context
-
-Truly useful recall is not just literal keyword search. It retrieves relevant experience by:
-
-- User preferences
-- Project stage
-- Problem type
-- Risk boundaries
-- Historical decisions
-
-### 3. Reflect: Reflection matters more than storage
-
-This is where the real gap is created:
-**Distill cross-scenario reusable patterns from a single event.**
-
-Examples:
-
-- This time it's not "a button broke", but "when multiple frontend touch points fail together, check JS syntax errors first"
-- This time it's not "upload succeeded", but "never declare delivery successful before verifying all key resources"
-
-### 4. Mental Models: The final goal is growing skills, not piling up archives
-
-The most valuable output is not raw records, but:
-
-- Judgment criteria
-- SOPs
-- Checklists
-- Risk boundaries
-- Reusable working methods
-
-This is what "learn, don't store" truly means.
+这不是风雷令要的长期协作方式。
 
 ---
 
-## Four-Layer Long-Term Memory Architecture
+## 从 Hindsight 学到的关键思想
 
-Layer 1: **World Facts** — stable background facts for long-term collaboration
+### 1. Retain：先保留原始事实，但不把原始事实当终点
 
-- Who the user is and their collaboration preferences
-- Where the project's canonical directory is
-- The fixed conventions for local testing vs. cloud deployment
-- Current product roadmap and stage decisions
+原始事实要记，但它只是原料，不是最终成果。
 
-→ Goes into `MEMORY.md`
+例如：
 
-Layer 2: **Experience Facts** — traces of real actions
+- 掌门确认了某个产品方向
+- 某次部署踩中了某个坑
+- 某个入口按钮失灵，最终定位到 JS 解析错误
 
-- What was changed in this round
-- How the problem was diagnosed
-- Which version was synced where
-- Which pipeline has been verified end-to-end
+这些都应该先保留。
 
-→ Goes into daily memory logs (`YYYY-MM-DD.md`), or dev logs / special reports when needed
+### 2. Recall：召回不能只靠关键词，还要靠结构和上下文
 
-Layer 3: **Observations** — patterns distilled from repeated facts
+真正有用的召回，不是只搜字面词，而是按：
 
-- Why a certain type of problem keeps recurring
-- Which verification convention is most often misjudged
-- How a certain type of requirement converges most stably
+- 用户偏好
+- 项目阶段
+- 问题类型
+- 风险边界
+- 历史决策
 
-→ Goes into `MEMORY.md`'s project decisions / long-term conventions section, or a new specification doc
+去把相关经验调出来。
 
-Layer 4: **Skills / Mental Models** — the highest-value layer
+### 3. Reflect：反思比存储更重要
 
-Once a pattern is stable enough and will be used repeatedly, it should no longer stay as a mere memory entry — it gets **promoted to a skill**.
+真正拉开差距的是这一步：
+**从一次事件里提炼出可跨场景复用的规律。**
 
-→ Crystallized as: skill packages, SOPs, fixed checklists, long-term methodology documents
+比如：
 
----
+- 这次不是"某按钮坏了"，而是"前端多个点触一起失灵时，优先排查 JS 语法错误"
+- 这次不是"上传成功了"，而是"未核对关键资源前，不能判断交付成功"
 
-## The "Learn, Don't Store" Standard Workflow
+### 4. Mental Model：最后要长成技能，而不是堆成档案
 
-### Step 1: Record facts — but only facts with long-term value
+最有价值的不是原始记录，而是：
 
-Not everything deserves long-term memory.
+- 判断准则
+- SOP
+- 检查清单
+- 风险边界
+- 可复用工作法
 
-Keep these:
-
-- Long-term user preferences
-- Fixed project rules
-- Important technical decisions
-- Recurring problem patterns
-- Experience that will definitely be reused
-
-Don't keep these:
-
-- Temporary error outputs
-- One-off search fragments
-- Expired temporary paths
-- Trivial details with no reuse value
-
-### Step 2: After each round of substantive work, ask one question
-
-**"What did I actually learn this time?"**
-
-Not "what did I do", but "how should I do it more reliably next time".
-
-### Step 3: When repetition is detected, upgrade
-
-Promote a memory to a skill when ANY of these conditions is met:
-
-- The same type of action has been repeated 2+ times
-- The same type of pitfall has been hit 2+ times
-- Forgetting it once causes significant rework
-- The pattern holds across multiple tasks
-- It is no longer "this time's experience" but "the way forward"
-
-### Step 4: Skills take priority over raw records
-
-Next time you encounter a similar task, you should NOT re-read all historical conversations.
-
-The correct order:
-
-1. Invoke the corresponding skill first
-2. Then check recent memories
-3. Only then read raw logs if needed
-
-In other words:
-**Use what you've already learned first; then look up what hasn't been upgraded yet.**
+这才叫"学而非存"。
 
 ---
 
-## Fixed Execution Principles
+## 风雷令的长期记忆分层
 
-### Principle 1: Memory is not inventory — memory is training data
+风雷Agent 的长期记忆，固定分成四层：
 
-If a piece of information cannot improve the quality of future judgment, it does not deserve to stay long-term.
+### 第 1 层：世界事实（World Facts）
 
-### Principle 2: Whatever can be promoted to a skill should not stay at the log layer forever
+这类信息相对稳定，是长期合作的背景事实。
 
-Logs are raw ore. Skills are the refined tools.
+例如：
 
-### Principle 3: After every substantive piece of work, do a light reflection
+- 掌门是谁、偏好什么协作方式
+- 项目正式目录在哪里
+- 本地测试与云端部署的固定口径是什么
+- 当前产品路线和阶段决策是什么
 
-At minimum, judge:
+→ 进入 `MEMORY.md`
 
-- Did this round produce a new pattern?
-- Should this pattern go into MEMORY, or be promoted directly to a skill?
-- Which type of task is it most likely to be reused in?
+### 第 2 层：经验事实（Experience Facts）
 
-### Principle 4: Skills must serve "faster and more stable next time"
+这类信息是某次真实行动的留痕。
 
-If a memory only proves "I've done this before", but doesn't help "I'll do it more reliably next time", its value is not high enough.
+例如：
+
+- 这轮改了什么
+- 问题怎么定位的
+- 哪个版本已同步到哪里
+- 哪条链路已跑通
+
+→ 进入当日记忆日志 `YYYY-MM-DD.md`，必要时进入开发日志或专项报告
+
+### 第 3 层：观察与规律（Observations）
+
+这类信息不是简单事实，而是从多次事实中抽出来的模式。
+
+例如：
+
+- 某类问题为什么总重复出现
+- 某种测试口径最容易误判在哪
+- 某类需求怎么收敛最稳
+
+→ 进入 `MEMORY.md` 的项目决策 / 长期约定部分，或新的规范文档
+
+### 第 4 层：技能与心智模型（Skills / Mental Models）
+
+这是最高价值层。
+
+当某类规律已经足够稳定，且会反复使用时，不再只当记忆保存，而要直接升格为技能。
+
+→ 沉淀成：技能包、SOP、固定清单、长期方法论文档
 
 ---
 
-## How to Know This Skill Is Actually Working
+## 学而非存的标准工作流
 
-You're not just "writing a document" — you're working in the Hindsight way when:
+### 第 1 步：先记事实，但只记有长期价值的事实
 
-- You no longer mechanically expand long-term memory; you actively filter for value
-- You can summarize scattered facts into project-level patterns
-- You can upgrade recurring patterns into SOPs or skill packages
-- Next time you face a similar task, you invoke the skill first instead of re-reading history from zero
-- As the project advances, skills grow while long-term memory stays cleaner
+不是所有内容都值得进入长期记忆。
 
-That's the real meaning of:
+应重点保留：
 
-**Not accumulating more — but getting better at doing.**
+- 用户长期偏好
+- 项目固定规则
+- 重要技术决策
+- 重复出现的问题模式
+- 后续一定还会用到的经验
+
+不应长期保留：
+
+- 临时错误输出
+- 一次性搜索碎片
+- 已失效的临时路径
+- 没有复用价值的细枝末节
+
+### 第 2 步：每轮有效工作后，问自己一句话
+
+**"这次我学到的，究竟是什么？"**
+
+不是"我做了什么"，而是"我以后该怎么更稳地做"。
+
+### 第 3 步：发现重复，就升级
+
+满足下面任一条件，就应考虑把记忆升级成技能：
+
+- 同类动作重复 2 次以上
+- 同类坑重复踩到 2 次以上
+- 忘掉一次就会带来明显返工
+- 该规律横跨多个任务仍然成立
+- 它已经不是"这次经验"，而是"今后工作法"
+
+### 第 4 步：技能优先于原始记录
+
+下一次再遇到类似任务时，不应该重新翻所有历史对话。
+
+正确顺序应是：
+
+1. 先调用对应技能
+2. 再去看最近记忆
+3. 最后才补读原始日志
+
+换句话说：
+**先用"已经学会的东西"，再查"还没升格的事实"。**
 
 ---
 
-## Inspiration
+## 风雷Agent 后续的固定执行原则
 
-The core ideas come from studying and absorbing the Hindsight project, including:
+### 原则 1：记忆不是库存，记忆是训练数据
 
-- The retain / recall / reflect three-stage model
-- The escalation from facts → observations → mental models
-- Emphasizing "learning over time" rather than just being a memory store
+如果一条信息不能提升后续判断质量，那它就不配长期留下。
 
-This skill does not copy its technical implementation. It translates the philosophy into a practical working method for AI agents collaborating with users over the long term.
+### 原则 2：能升格成技能的，不长期停留在日志层
+
+日志是原矿，技能才是提炼后的兵器。
+
+### 原则 3：每次完成 substantive work，都要做一次轻反思
+
+至少要判断：
+
+- 这次有没有形成新规律
+- 这条规律是写进 MEMORY，还是直接升成技能
+- 它以后最可能在哪类任务复用
+
+### 原则 4：技能应服务于"下一次更快更稳"
+
+如果一个记忆只能证明"我做过"，但不能帮助"我下次更稳地做"，那它的价值就不够高。
+
+---
+
+## 什么时候说明这套技能已经真正生效
+
+满足下面几点，才算不是"写了一份文档"，而是真的开始按"学而非存"思路工作：
+
+- 不再机械地扩大长期记忆，而会主动筛选价值
+- 能把零散事实总结成项目规律
+- 能把重复规律升级成 SOP 或技能包
+- 下次做类似任务时，优先调用技能，而不是重新从零读历史
+- 随着项目推进，技能越来越多，但长期记忆反而更清晰
+
+这才叫：
+**不是越存越多，而是越做越会。**
+
+---
+
+## 灵感来源
+
+本技能的核心思想，来自对 Hindsight 项目的学习与吸收，重点包括：
+
+- retain / recall / reflect 三段式
+- 从 facts 到 observations 再到 mental models 的升维思路
+- 强调 "learning over time" 而不是只做 memory store
+
+我们没有照搬它的技术实现，而是把它翻译成适合风雷令、适合风雷Agent 长期协作的工作方法。
 
 ---
 
